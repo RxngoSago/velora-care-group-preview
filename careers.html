@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Careers at Velora</title>
+<meta name="claude:search" content="Careers page for a home care company with a four-step job application form. Applicants choose who they would like to support, from older adults to children with disabilities and autism, rank their choices, pick role, hours and shifts, add experience, checks and contact details, then review and send. Warm espresso and copper design.">
+<meta name="description" content="Join Velora Care Group in Preston. Support older adults at home and children with disabilities and autism. Choose the work you prefer and apply in about 10 minutes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, plain and reassuring, written for worried adult children and tired parents (the owner's own direction, kept).
+   IDEA: an ordinary day kept ordinary - routines, familiar faces, a now-and-next board for children.
+   PICTURE: the home-visit form in the hero, then the picture-card timetable in the children's section.
+   COLOUR and TYPE: espresso brown, copper accent, warm white, slate logo; Plus Jakarta Sans throughout, Marcellus for the wordmark.
+   LAYOUT: white header, hero with form card, honest status strip, dark espresso panels for reassurance, call bar fixed on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#fffdfb,#1a1411);--ink:light-dark(#2e211c,#f6ede7);--muted:light-dark(#6b5a52,#cbbab0);
+--plum:light-dark(#3a2a24,#2a1f1b);--plum2:light-dark(#4a3730,#3a2c26);--lav:light-dark(#f8f0ea,#231b17);--line:light-dark(#ecdfd6,#3b2f29);
+--card:light-dark(#ffffff,#211915);--gold:#a85f3d;--goldink:#ffffff;--soft:light-dark(#f6e8df,#3a2a22);--slate:light-dark(#2b3a4a,#c9d5e2);
+--link:light-dark(#94512f,#e9b08f);--err:light-dark(#b3261e,#ff9d94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:90px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(38px,5.4vw,58px)}h2{font-size:clamp(30px,3.6vw,42px)}h3{font-size:21px;line-height:1.25;letter-spacing:-.01em}
+p{margin:0 0 1em;max-width:64ch}a{color:var(--link)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto}.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.lede{font-size:19px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:999px;font:700 17px/1.2 "Plus Jakarta Sans",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.gold{background:var(--gold);color:#fff}.btn.gold:hover{background:#8f4f31}
+.btn.plum{background:light-dark(#3a2a24,#f6ede7);color:light-dark(#fff,#2a1f1b)}
+.btn.line{border-color:var(--line);color:var(--ink);background:var(--card)}
+.btn.white{background:#fff;color:#2e211c}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:30;background:light-dark(rgba(255,253,251,.96),rgba(26,20,17,.96));border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.top .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,18px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--slate);margin-right:auto}
+.brand svg{width:42px;height:42px;flex:none}
+.brand span{font:400 32px/1 Marcellus,Georgia,serif;letter-spacing:.04em}
+.top nav{display:flex;gap:2px;flex-wrap:wrap}
+.top nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:10px;font-size:16px;font-weight:500}
+.top nav a:hover,.top nav a[aria-current]{background:var(--lav)}
+.top .call{min-height:46px;padding:8px 20px;white-space:nowrap}
+.top nav a{flex:none;white-space:nowrap}
+.menu{display:none;align-items:center;gap:8px;min-height:46px;padding:8px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:700 16px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.menu svg{width:22px;height:22px}
+@media(max-width:900px){
+  .top .call{display:none}.menu{display:inline-flex}
+  .top nav{display:none;order:3;width:100%;flex-direction:column;gap:0;padding:6px 0 4px}
+  .top.open nav{display:flex}
+  .top nav a{padding:14px 6px;font-size:18px;border-top:1px solid var(--line);border-radius:0}}
+@media(max-width:400px){.brand span{font-size:27px}.brand svg{width:36px;height:36px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Velora Care Group, home">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 25C18 20 13.5 16.5 13.5 12.2 13.5 9.2 15.8 7 18.6 7c2.2 0 4 1.3 5.4 3.2C25.4 8.3 27.2 7 29.4 7c2.8 0 5.1 2.2 5.1 5.2 0 4.3-4.5 7.8-10.5 12.8z" fill="currentColor"/><path d="M5 17c0-1.7 2.6-1.7 2.6 0l1 10c.8 3.5 3.4 5.6 6.9 6.6l6 1.7c1.1.3 1.5 1.1 1.5 2.2V44h-8.5v-3C11 39.6 6.8 36.4 5.8 31zM43 17c0-1.7-2.6-1.7-2.6 0l-1 10c-.8 3.5-3.4 5.6-6.9 6.6l-6 1.7c-1.1.3-1.5 1.1-1.5 2.2V44h8.5v-3c3.5-1.4 7.7-4.6 8.7-10z" fill="currentColor"/></svg>
+    <span>Velora</span>
+  </a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="mainnav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Menu</span></button>
+  <nav aria-label="Main" id="mainnav"><a href="index.html#services">Services</a><a href="index.html#children">Children</a><a href="index.html#how">How it works</a><a href="index.html#paying">Paying for care</a><a href="careers.html" aria-current="page">Careers</a><a href="index.html#contact">Contact</a></nav>
+  <a class="btn gold call" href="tel:+447377076679"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l2.6 3.2-1.6 2.4a12 12 0 0 0 7.3 7.3l2.4-1.6 3.2 2.6-1.4 3.1C10.6 20.8 3.2 13.4 3.5 4.9z" fill="currentColor"/></svg>07377 076679</a>
+</div></header>
+
+<main>
+<style>
+.hero{background:var(--plum);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:center}
+@media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero .lede{font-size:19px;color:#e3d3c8}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:24px 0 0;padding:0;list-style:none;font-size:15px;color:#e3d3c8}
+.facts li::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--gold);margin-right:8px}
+.next{list-style:none;counter-reset:n;margin:0;padding:22px 24px;background:var(--plum2);border-radius:20px}
+.next li{counter-increment:n;position:relative;padding:0 0 16px 48px;color:#e3d3c8}
+.next li:last-child{padding-bottom:0}
+.next li::before{content:counter(n);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--goldink);font:700 17px/34px "Plus Jakarta Sans",sans-serif;text-align:center}
+.next b{color:#fff;display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:18px}
+.notice{background:var(--lav);border-bottom:2px solid var(--line)}
+.notice .wrap{padding:18px max(5vw,16px)}.notice p{margin:0;max-width:none}
+</style>
+<section class="hero band"><div class="wrap">
+  <div>
+    <h1>Work with Velora and make a real difference close to home</h1>
+    <p class="lede">We're looking for kind, patient people to support older adults in their own homes and children with disabilities and autism across Preston. Tell us who you'd most like to support and we'll match you to work that suits you.</p>
+    <div class="btns"><a class="btn gold" href="#apply">Start your application</a></div>
+    <ul class="facts"><li>Takes about 10 minutes</li><li>Ongoing training</li><li>Flexible hours</li><li>New to care? Welcome</li></ul>
+  </div>
+  <ol class="next" aria-label="What happens after you apply">
+    <li><b>Apply online</b>Choose the work you prefer and tell us about yourself.</li>
+    <li><b>A friendly call</b>We talk through your preferences and availability.</li>
+    <li><b>Interview and checks</b>References, an enhanced DBS check and right to work.</li>
+    <li><b>Training and shadowing</b>You learn alongside experienced colleagues first.</li>
+    <li><b>Start supporting people</b>With the people and hours you asked for.</li>
+  </ol>
+</div></section>
+
+<section class="notice" aria-label="Registration status"><div class="wrap">
+  <p><b>We're building our team ahead of CQC registration.</b> Until we're registered, roles focus on companionship, days out and help at home. Personal care work starts once registration is complete.</p>
+</div></section>
+
+<style>
+.apply{max-width:780px;margin:0 auto}
+.progress{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;list-style:none;padding:0;margin:0 0 30px;font-size:14px}
+.progress li{border-top:5px solid var(--line);padding-top:8px;color:var(--muted)}
+.progress li.on{border-color:var(--gold);color:var(--ink);font-weight:700}
+.progress li.done{border-color:var(--plum);color:var(--ink)}
+@media(max-width:520px){.progress li span{display:none}}
+label,legend{font-weight:700;display:block;margin-bottom:6px}
+.hint{display:block;font-weight:400;color:var(--muted);font-size:15px;margin-top:2px}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:11px 12px;min-height:48px}
+input:focus,select:focus,textarea:focus{border-color:var(--link);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 60%,transparent)}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0;padding:0;margin:0 0 26px}.field{margin-bottom:22px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+@media(max-width:560px){.row2{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{font-weight:400;margin:0;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:2px solid var(--line);border-radius:999px;cursor:pointer;background:var(--card)}
+.chips input{width:18px;height:18px;accent-color:#a85f3d}
+.chips label:has(input:checked){border-color:var(--plum);background:var(--lav);font-weight:700}
+.chips label:has(input:focus-visible),.areas label:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:560px){.areas{grid-template-columns:minmax(0,1fr)}}
+.areas label{font-weight:400;margin:0;display:grid;grid-template-columns:24px minmax(0,1fr);gap:4px 12px;padding:14px 16px;border:2px solid var(--line);border-radius:16px;cursor:pointer;background:var(--card)}
+.areas input{width:22px;height:22px;margin:2px 0 0;accent-color:#a85f3d}
+.areas b{font-family:"Plus Jakarta Sans",sans-serif;font-size:18px}
+.areas span{grid-column:2;color:var(--muted);font-size:15px;line-height:1.4}
+.areas label:has(input:checked){border-color:var(--plum);background:var(--lav);box-shadow:inset 6px 0 0 var(--gold)}
+.rank{margin:16px 0 0;padding:16px;border-radius:16px;background:var(--lav)}
+.rank ol{list-style:none;margin:10px 0 0;padding:0}
+.rank li{display:flex;align-items:center;gap:10px;padding:8px 10px;background:var(--card);border:2px solid var(--line);border-radius:12px;margin-bottom:6px}
+.rank li .n{font:700 15px "Plus Jakarta Sans",sans-serif;width:28px;height:28px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;flex:none}
+.rank li:first-child .n{background:var(--gold);color:var(--goldink)}
+.rank li .t{flex:1}.rank li small{color:var(--muted);display:block}
+.rank button{width:44px;height:44px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer;font-size:18px}
+.rank button:disabled{opacity:.35;cursor:default}
+.nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px;padding-top:22px;border-top:2px solid var(--line)}
+.errsum{background:color-mix(in srgb,var(--err) 10%,var(--bg));border:2px solid var(--err);border-radius:12px;padding:14px 18px;margin-bottom:24px}
+.errsum ul{margin:6px 0 0;padding-left:1.2em}.errsum a{color:var(--err);font-weight:700}
+[aria-invalid=true]{border-color:var(--err)!important}
+fieldset[aria-invalid=true]{border-left:4px solid var(--err);padding-left:12px}
+.review{margin:0}.review>div{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.review dt{font-weight:700}.review dd{margin:0}
+@media(max-width:520px){.review>div{grid-template-columns:minmax(0,1fr)}}
+.linkbtn{background:none;border:0;color:var(--link);text-decoration:underline;font:inherit;cursor:pointer;padding:10px 0;min-height:44px}
+.sr{position:absolute;left:-9999px}
+.note{font-size:14px;color:var(--muted)}
+.donebox{text-align:center;padding:40px 20px;background:var(--lav);border-radius:20px}
+.donebox svg{width:72px;height:72px}.donebox p{margin-inline:auto}
+</style>
+<section class="band" id="apply" aria-labelledby="apply-h"><div class="apply">
+  <h2 id="apply-h">Apply to join our team</h2>
+  <p class="note" style="margin-bottom:22px">Your answers are saved on this device as you go, so you can come back and finish later.</p>
+  <ol class="progress" id="progress">
+    <li>Step 1<span>: Your preferences</span></li><li>Step 2<span>: Experience</span></li><li>Step 3<span>: About you</span></li><li>Step 4<span>: Check and send</span></li>
+  </ol>
+
+  <form id="app" novalidate>
+    <div class="errsum" id="errsum" role="alert" tabindex="-1" hidden></div>
+
+    <div class="step" data-step="0">
+      <h3 tabindex="-1">Who would you like to support?</h3>
+      <fieldset id="f-areas"><legend>Choose all that interest you<span class="hint">Pick as many as you like. You can put them in order of preference next.</span></legend>
+        <div class="areas">
+          <label><input type="checkbox" name="areas" value="children"><b>Children with disabilities and autism</b><span>Days out, play, routines and giving parents a break.</span></label>
+          <label><input type="checkbox" name="areas" value="older"><b>Older adults at home</b><span>Visits, companionship, meals and help around the home.</span></label>
+          <label><input type="checkbox" name="areas" value="adults"><b>Adults with autism or learning disabilities</b><span>Supporting people to live independently and get out into their community.</span></label>
+          <label><input type="checkbox" name="areas" value="respite"><b>Respite and sitting</b><span>Longer visits and evenings so family carers can rest.</span></label>
+        </div>
+      </fieldset>
+      <div class="rank field" id="rank" hidden>
+        <b id="rank-h">Put them in order of preference</b><span class="hint">Your first choice is where we'll try to place you most often.</span>
+        <ol aria-labelledby="rank-h" id="rank-list"></ol>
+      </div>
+      <fieldset id="f-role"><legend>Which role are you applying for?</legend>
+        <div class="chips">
+          <label><input type="radio" name="role" value="Care and support worker"> Care and support worker</label>
+          <label><input type="radio" name="role" value="Senior care worker"> Senior care worker</label>
+          <label><input type="radio" name="role" value="Care coordinator"> Care coordinator</label>
+          <label><input type="radio" name="role" value="Not sure yet"> Not sure yet</label>
+        </div>
+      </fieldset>
+      <fieldset id="f-hours"><legend>What hours do you want?</legend>
+        <div class="chips"><label><input type="checkbox" name="hours" value="Full-time"> Full-time</label><label><input type="checkbox" name="hours" value="Part-time"> Part-time</label><label><input type="checkbox" name="hours" value="Flexible or bank"> Flexible (pick up shifts when you can)</label></div>
+      </fieldset>
+      <fieldset id="f-shifts"><legend>When can you work?</legend>
+        <div class="chips"><label><input type="checkbox" name="shifts" value="Mornings"> Mornings</label><label><input type="checkbox" name="shifts" value="Daytimes"> Daytimes</label><label><input type="checkbox" name="shifts" value="After school"> After school (3pm to 7pm)</label><label><input type="checkbox" name="shifts" value="Evenings"> Evenings</label><label><input type="checkbox" name="shifts" value="Weekends"> Weekends</label><label><input type="checkbox" name="shifts" value="School holidays"> School holidays</label><label><input type="checkbox" name="shifts" value="Nights and sleep-ins"> Nights and sleep-ins</label></div>
+      </fieldset>
+      <fieldset id="f-travel"><legend>How will you get to work?<span class="hint">Home visits and days out usually need a driver with a car.</span></legend>
+        <div class="chips"><label><input type="radio" name="travel" value="Driver with own car"> I drive and have a car</label><label><input type="radio" name="travel" value="Driver, no car"> I drive but don't have a car</label><label><input type="radio" name="travel" value="Public transport"> Public transport</label></div>
+      </fieldset>
+    </div>
+
+    <div class="step" data-step="1" hidden>
+      <h3 tabindex="-1">Your experience and checks</h3>
+      <div class="field"><label for="years">How much care or support experience do you have?<span class="hint">This includes paid work, volunteering and caring for family.</span></label>
+        <select id="years" name="experience"><option value="">Choose one</option><option>None yet, I'm new to care</option><option>Less than 1 year</option><option>1 to 3 years</option><option>3 to 5 years</option><option>More than 5 years</option></select></div>
+      <fieldset><legend>Qualifications<span class="hint">Tick any you have. It's fine if you have none yet.</span></legend>
+        <div class="chips"><label><input type="checkbox" name="quals" value="Care Certificate"> Care Certificate</label><label><input type="checkbox" name="quals" value="Level 2 Health and Social Care"> Level 2 Health and Social Care</label><label><input type="checkbox" name="quals" value="Level 3 Health and Social Care"> Level 3</label><label><input type="checkbox" name="quals" value="Level 3 Children and Young People"> Level 3 Children and Young People</label><label><input type="checkbox" name="quals" value="Autism training"> Autism training</label><label><input type="checkbox" name="quals" value="First aid"> First aid</label></div>
+      </fieldset>
+      <fieldset><legend>Experience with<span class="hint">Tick anything you've supported people with.</span></legend>
+        <div class="chips"><label><input type="checkbox" name="skills" value="Autistic children"> Autistic children</label><label><input type="checkbox" name="skills" value="Children with physical disabilities"> Children with physical disabilities</label><label><input type="checkbox" name="skills" value="Learning disabilities"> Learning disabilities</label><label><input type="checkbox" name="skills" value="Behaviour that challenges"> Behaviour that challenges</label><label><input type="checkbox" name="skills" value="Sensory needs"> Sensory needs</label><label><input type="checkbox" name="skills" value="Makaton or picture communication"> Makaton or picture communication</label><label><input type="checkbox" name="skills" value="Epilepsy"> Epilepsy</label><label><input type="checkbox" name="skills" value="Dementia"> Dementia</label><label><input type="checkbox" name="skills" value="Older people living alone"> Older people living alone</label><label><input type="checkbox" name="skills" value="Hoists and moving and handling"> Hoists and moving and handling</label></div>
+      </fieldset>
+      <fieldset id="f-rtw"><legend>Do you have the right to work in the UK?</legend>
+        <div class="chips"><label><input type="radio" name="rightToWork" value="Yes, no visa needed"> Yes, no visa needed</label><label><input type="radio" name="rightToWork" value="Yes, with a visa"> Yes, with a visa</label><label><input type="radio" name="rightToWork" value="I would need sponsorship"> I'd need sponsorship</label></div>
+      </fieldset>
+      <fieldset id="f-dbs"><legend>Do you have an enhanced DBS check?<span class="hint">Work with children needs a check of the children's barred list.</span></legend>
+        <div class="chips"><label><input type="radio" name="dbs" value="Yes, on the Update Service"> Yes, on the Update Service</label><label><input type="radio" name="dbs" value="Yes, not on the Update Service"> Yes, not on the Update Service</label><label><input type="radio" name="dbs" value="No, I'll need a new one"> No, I'll need a new one</label></div>
+      </fieldset>
+    </div>
+
+    <div class="step" data-step="2" hidden>
+      <h3 tabindex="-1">About you</h3>
+      <div class="row2">
+        <div class="field"><label for="first">First name</label><input id="first" name="firstName" type="text" autocomplete="given-name"></div>
+        <div class="field"><label for="last">Last name</label><input id="last" name="lastName" type="text" autocomplete="family-name"></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="postcode">Postcode<span class="hint">So we can offer work near you</span></label><input id="postcode" name="postcode" type="text" autocomplete="postal-code" style="text-transform:uppercase"></div>
+        <div class="field"><label for="start">When could you start?</label><select id="start" name="start"><option value="">Choose one</option><option>Straight away</option><option>Within 2 weeks</option><option>Within a month</option><option>In more than a month</option></select></div>
+      </div>
+      <div class="field"><label for="cv">Upload your CV <span class="hint" style="display:inline">(optional)</span><span class="hint">PDF or Word, up to 5 MB. No CV? No problem.</span></label><input id="cv" name="cv" type="file" accept=".pdf,.doc,.docx"></div>
+      <div class="field"><label for="why">Why would you like to work in care? <span class="hint" style="display:inline">(optional)</span><span class="hint">A few sentences is plenty.</span></label><textarea id="why" name="why"></textarea></div>
+      <div class="field"><label for="heard">How did you hear about us? <span class="hint" style="display:inline">(optional)</span></label><select id="heard" name="heard"><option value="">Choose one</option><option>Job website</option><option>Facebook or Instagram</option><option>Google</option><option>A friend or family member</option><option>Other</option></select></div>
+      <fieldset id="f-consent"><div class="chips"><label><input type="checkbox" id="consent" name="consent" value="yes"> I agree that Velora Care Group can store my details to process my application.</label></div></fieldset>
+    </div>
+
+    <div class="step" data-step="3" hidden>
+      <h3 tabindex="-1">Check your answers</h3>
+      <dl class="review" id="review"></dl>
+    </div>
+
+    <div class="nav">
+      <button type="button" class="btn line" id="back" hidden>Back</button>
+      <button type="submit" class="btn plum" id="next" style="margin-left:auto">Continue</button>
+    </div>
+  </form>
+
+  <div class="donebox" id="done" tabindex="-1" hidden>
+    <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#f2a93b"/><path d="M22 37 l10 10 l19 -21" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <h3>Application sent</h3>
+    <p>Thank you, <span id="d-name"></span>. We'll call you soon to talk about the work you'd enjoy. Questions? Call 07377 076679.</p>
+    <p class="note" id="d-prev" hidden>Preview only: this form isn't connected to an inbox yet, so nothing was sent.</p>
+  </div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--plum);color:#d9c8bd;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+footer a{color:#fff}footer h3{color:#fff;font-size:18px}
+footer .fb{display:flex;align-items:center;gap:10px;color:#fff;font:400 30px/1 Marcellus,Georgia,serif;letter-spacing:.04em;margin-bottom:12px}
+footer .fb svg{width:38px;height:38px}
+footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);padding-top:18px;font-size:14px}
+.bar{display:none}
+@media(max-width:760px){
+  .bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:light-dark(rgba(255,253,251,.96),rgba(26,20,17,.96));border-top:1px solid var(--line)}
+  .bar .btn{min-height:52px;padding:10px 12px;font-size:16px}
+  body{padding-bottom:78px}}
+</style>
+<footer class="band"><div class="wrap">
+  <div><div class="fb"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 25C18 20 13.5 16.5 13.5 12.2 13.5 9.2 15.8 7 18.6 7c2.2 0 4 1.3 5.4 3.2C25.4 8.3 27.2 7 29.4 7c2.8 0 5.1 2.2 5.1 5.2 0 4.3-4.5 7.8-10.5 12.8z" fill="#e0a585"/><path d="M5 17c0-1.7 2.6-1.7 2.6 0l1 10c.8 3.5 3.4 5.6 6.9 6.6l6 1.7c1.1.3 1.5 1.1 1.5 2.2V44h-8.5v-3C11 39.6 6.8 36.4 5.8 31zM43 17c0-1.7-2.6-1.7-2.6 0l-1 10c-.8 3.5-3.4 5.6-6.9 6.6l-6 1.7c-1.1.3-1.5 1.1-1.5 2.2V44h8.5v-3c3.5-1.4 7.7-4.6 8.7-10z" fill="#fff"/></svg>Velora</div><p>Home care for older adults and support for children with disabilities and autism in Preston and the North West.</p></div>
+  <div><h3>Contact</h3><p>07377 076679<br>esther.wachira@veloracaregroup.co.uk<br>18 Dawson Walk, Preston PR1 1NJ</p></div>
+  <div><h3>Pages</h3><p><a href="index.html#services">Services</a><br><a href="index.html#children">Children</a><br><a href="index.html#how">How it works</a><br><a href="index.html#paying">Paying for care</a><br><a href="careers.html">Careers</a><br><a href="index.html#contact">Contact</a></p></div>
+  <p class="legal">© 2026 Velora Care Group Ltd. Company number 17233760. Registered office: 18 Dawson Walk, Preston PR1 1NJ. Website by Loom Web Agency.</p>
+</div></footer>
+<nav class="bar" aria-label="Quick contact"><a class="btn plum" href="tel:+447377076679"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l2.6 3.2-1.6 2.4a12 12 0 0 0 7.3 7.3l2.4-1.6 3.2 2.6-1.4 3.1C10.6 20.8 3.2 13.4 3.5 4.9z" fill="currentColor"/></svg>Call</a><a class="btn gold" href="index.html#visit">Arrange a visit</a></nav>
+
+<script>
+{
+  const FORM_ENDPOINT = ''; // Set to your form handler URL when the site goes live.
+  const KEY = 'velora-application-draft';
+  const AREAS = {children:'Children with disabilities and autism',older:'Older adults at home',adults:'Adults with autism or learning disabilities',respite:'Respite and sitting'};
+  const form = document.getElementById('app'), steps = [...form.querySelectorAll('.step')];
+  const prog = [...document.querySelectorAll('#progress li')], sum = document.getElementById('errsum');
+  const back = document.getElementById('back'), next = document.getElementById('next');
+  const rankBox = document.getElementById('rank'), rankList = document.getElementById('rank-list');
+  let cur = 0, order = [];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const vals = n => [...form.querySelectorAll(`[name=${n}]:checked`)].map(i => i.value);
+  const val = n => { const el = form.elements[n]; return el ? (el.value || '').trim() : ''; };
+
+  function drawRank() {
+    const picked = vals('areas');
+    order = order.filter(a => picked.includes(a)).concat(picked.filter(a => !order.includes(a)));
+    rankBox.hidden = order.length < 2;
+    rankList.innerHTML = order.map((a, i) => `<li><span class="n">${i + 1}</span><span class="t">${esc(AREAS[a])}${i === 0 ? '<small>First choice</small>' : ''}</span>
+      <button type="button" data-mv="${a}" data-d="-1" aria-label="Move ${esc(AREAS[a])} up" ${i === 0 ? 'disabled' : ''}>&uarr;</button>
+      <button type="button" data-mv="${a}" data-d="1" aria-label="Move ${esc(AREAS[a])} down" ${i === order.length - 1 ? 'disabled' : ''}>&darr;</button></li>`).join('');
+  }
+  rankList.addEventListener('click', e => {
+    const b = e.target.closest('button[data-mv]'); if (!b) return;
+    const i = order.indexOf(b.dataset.mv), j = i + Number(b.dataset.d);
+    [order[i], order[j]] = [order[j], order[i]]; drawRank(); save();
+    const again = rankList.querySelector(`button[data-mv="${b.dataset.mv}"][data-d="${b.dataset.d}"]`);
+    (again && !again.disabled ? again : rankList.querySelector(`button[data-mv="${b.dataset.mv}"]:not(:disabled)`))?.focus();
+  });
+
+  function rules(i) {
+    const e = [], need = (ok, id, msg) => { if (!ok) e.push({ id, msg }); };
+    if (i === 0) {
+      need(vals('areas').length, 'f-areas', 'Choose at least one group you would like to support');
+      need(vals('role').length, 'f-role', 'Choose the role you are applying for');
+      need(vals('hours').length, 'f-hours', 'Choose the hours you want');
+      need(vals('shifts').length, 'f-shifts', 'Choose at least one time you can work');
+      need(vals('travel').length, 'f-travel', 'Tell us how you will get to work');
+    } else if (i === 1) {
+      need(val('experience'), 'years', 'Choose how much experience you have');
+      need(vals('rightToWork').length, 'f-rtw', 'Tell us about your right to work in the UK');
+      need(vals('dbs').length, 'f-dbs', 'Tell us about your DBS check');
+    } else if (i === 2) {
+      need(val('firstName'), 'first', 'Enter your first name');
+      need(val('lastName'), 'last', 'Enter your last name');
+      need(/^\S+@\S+\.\S+$/.test(val('email')), 'email', 'Enter a valid email address, like name@example.com');
+      need(val('phone').replace(/\D/g, '').length >= 10, 'phone', 'Enter a phone number with at least 10 digits');
+      need(/^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i.test(val('postcode')), 'postcode', 'Enter a full UK postcode, like PR1 1NJ');
+      need(val('start'), 'start', 'Choose when you could start');
+      need(document.getElementById('consent').checked, 'f-consent', 'Tick the box to agree we can store your details');
+      const cv = document.getElementById('cv').files[0];
+      if (cv) need(cv.size <= 5 * 1024 * 1024, 'cv', 'Your CV must be 5 MB or smaller');
+    }
+    return e;
+  }
+
+  function showErrors(e) {
+    form.querySelectorAll('[aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+    if (!e.length) { sum.hidden = true; return; }
+    e.forEach(x => document.getElementById(x.id).setAttribute('aria-invalid', 'true'));
+    sum.innerHTML = `<b>There ${e.length === 1 ? 'is a problem' : 'are ' + e.length + ' problems'} to fix</b><ul>${e.map(x => `<li><a href="#${x.id}">${esc(x.msg)}</a></li>`).join('')}</ul>`;
+    sum.hidden = false; sum.focus();
+  }
+  sum.addEventListener('click', ev => {
+    const a = ev.target.closest('a'); if (!a) return; ev.preventDefault();
+    const t = document.getElementById(a.getAttribute('href').slice(1));
+    (t.matches('input,select,textarea') ? t : t.querySelector('input'))?.focus();
+  });
+
+  function review() {
+    const rows = [
+      ['Who you want to support, in order', order.map((a, i) => `${i + 1}. ${AREAS[a]}`).join('\n'), 0],
+      ['Role', vals('role')[0], 0], ['Hours', vals('hours').join(', '), 0], ['When you can work', vals('shifts').join(', '), 0], ['Getting to work', vals('travel')[0], 0],
+      ['Experience', val('experience'), 1], ['Qualifications', vals('quals').join(', ') || 'None yet', 1],
+      ['Experience with', vals('skills').join(', ') || 'Not given', 1], ['Right to work', vals('rightToWork')[0], 1], ['DBS', vals('dbs')[0], 1],
+      ['Name', val('firstName') + ' ' + val('lastName'), 2], ['Email', val('email'), 2], ['Mobile', val('phone'), 2],
+      ['Postcode', val('postcode').toUpperCase(), 2], ['Can start', val('start'), 2],
+      ['CV', document.getElementById('cv').files[0]?.name || 'Not uploaded', 2]
+    ];
+    document.getElementById('review').innerHTML = rows.map(([k, v, s]) => `<div><dt>${esc(k)}</dt><dd>${esc(v).replace(/\n/g, '<br>')}<br><button type="button" class="linkbtn" data-go="${s}">Change<span class="sr"> ${esc(k.toLowerCase())}</span></button></dd></div>`).join('');
+  }
+  document.getElementById('review').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) show(Number(b.dataset.go)); });
+
+  function show(i) {
+    cur = i; steps.forEach((s, k) => s.hidden = k !== i);
+    prog.forEach((p, k) => { p.className = k < i ? 'done' : k === i ? 'on' : ''; k === i ? p.setAttribute('aria-current', 'step') : p.removeAttribute('aria-current'); });
+    back.hidden = i === 0; next.textContent = i === 3 ? 'Send application' : 'Continue';
+    sum.hidden = true; if (i === 3) review();
+    document.getElementById('apply').scrollIntoView({ block: 'start' });
+    steps[i].querySelector('h3').focus({ preventScroll: true });
+  }
+  back.addEventListener('click', () => show(cur - 1));
+
+  form.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const e = rules(cur); showErrors(e); if (e.length) return;
+    if (cur < 3) { show(cur + 1); return; }
+    const fd = new FormData(form); fd.set('preferenceOrder', order.map(a => AREAS[a]).join(' > '));
+    next.disabled = true; next.textContent = 'Sending…';
+    if (FORM_ENDPOINT) {
+      try { const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: fd }); if (!r.ok) throw 0; }
+      catch (x) { next.disabled = false; next.textContent = 'Send application'; showErrors([{ id: 'review', msg: "Your application didn't send. Check your connection and try again, or call 07377 076679." }]); return; }
+    } else document.getElementById('d-prev').hidden = false;
+    try { localStorage.removeItem(KEY); } catch (x) {}
+    form.hidden = true; document.getElementById('progress').hidden = true;
+    document.getElementById('d-name').textContent = val('firstName');
+    const d = document.getElementById('done'); d.hidden = false; d.focus();
+  });
+
+  function save() {
+    const data = { order };
+    for (const el of form.elements) {
+      if (!el.name || el.type === 'file') continue;
+      if (el.type === 'checkbox' || el.type === 'radio') { if (el.checked) (data[el.name] ||= []).push(el.value); }
+      else data[el.name] = el.value;
+    }
+    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (x) {}
+  }
+  function restore() {
+    let data; try { data = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (x) {}
+    if (!data) return;
+    for (const el of form.elements) {
+      if (!el.name || el.type === 'file' || !(el.name in data)) continue;
+      if (el.type === 'checkbox' || el.type === 'radio') el.checked = [].concat(data[el.name]).includes(el.value);
+      else el.value = data[el.name];
+    }
+    order = Array.isArray(data.order) ? data.order.filter(a => AREAS[a]) : [];
+  }
+
+  form.addEventListener('change', e => { if (e.target.name === 'areas') drawRank(); save(); });
+  form.addEventListener('input', save);
+  restore(); drawRank();
+  prog[0].className = 'on'; prog[0].setAttribute('aria-current', 'step');
+}
+</script>
+<script>
+{
+  const top = document.querySelector('.top'), btn = top && top.querySelector('.menu');
+  if (btn) {
+    const set = open => { top.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); btn.lastElementChild.textContent = open ? 'Close' : 'Menu'; };
+    btn.addEventListener('click', () => set(!top.classList.contains('open')));
+    top.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => set(false)));
+  }
+}
+</script>
+</body>
+</html>
